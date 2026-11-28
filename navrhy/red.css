@@ -3,22 +3,15 @@
 .hero-photo img{aspect-ratio:auto}.hero-photo{max-width:380px}
 .hero .btn-outline-white{border-color:#f3b8be;color:#fff;background:transparent}.hero .btn-outline-white:hover{background:#a51b2e;color:#fff}.hero-photo{border-radius:190px 190px 10px 10px}
 
-.hero-cervena { position: relative; isolation: isolate; overflow: hidden; background: #77152a; }
-.hero-cervena .hero-layout { display: block; }
-.hero-cervena .hero-backdrop {
-  position: absolute; inset: 0 0 0 auto; width: 85%; height: 100%;
-  object-fit: cover; object-position: center; z-index: -2;
+.hero-cervena { background: linear-gradient(115deg, #81152a, #aa2337 68%, #77152a); }
+.hero-cervena .hero-layout { display: grid; grid-template-columns: 1.2fr .8fr; }
+.hero-cervena .hero-landmark {
+  width: min(100%, 315px); height: auto; justify-self: center;
+  border-radius: 9rem 9rem 4px 4px; border: 2px solid #ffc9ae;
 }
-.hero-cervena::before {
-  content: ''; position: absolute; inset: 0; z-index: -1;
-  background: linear-gradient(90deg, #77152a 5%, #85172bef 35%, #691426d9 53%, transparent 82%);
-}
-.hero-cervena .hero-content { max-width: 580px; }
 .hero-cervena h1 { font-size: clamp(3.6rem, 6.4vw, 6.5rem); line-height: .98; }
 .hero-cervena .hero-stats { max-width: 480px; }
 @media (max-width: 760px) {
-  .hero-cervena { padding-top: clamp(266px, 68vw, 370px); }
-  .hero-cervena .hero-backdrop { top: 142px; width: 100%; height: 280px; }
-  .hero-cervena::before { background: linear-gradient(to bottom, transparent 145px, #77152a96 245px, #77152a 390px); }
-  .hero-cervena .hero-badge { background: #77152a; padding: 7px 10px; }
+  .hero-cervena .hero-layout { grid-template-columns: 1fr; }
+  .hero-cervena .hero-landmark { width: min(72vw, 280px); }
 }
