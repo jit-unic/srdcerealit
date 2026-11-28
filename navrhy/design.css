@@ -35,3 +35,18 @@ body{background:#fffdfb} .design-switch{position:fixed;z-index:1200;inset:0 0 au
   .hero-svetla .hero-photo { grid-row: 3; max-width: min(72vw, 280px); }
   .hero-svetla .hero-btns, .hero-svetla .hero-subtitle { margin: 0; }
 }
+
+.btn, .header-phone { border-radius: 999px; }
+.contact-card, .feature-card-dark, .about-photo-card { border-radius: 22px; }
+.form-input, .form-textarea { border-radius: 13px; }
+.hero-svetla .hero-photo { border-radius: 84px 30px 30px 30px; }
+.hero-svetla .hero-photo img { border-radius: 76px 22px 22px 22px; }
+.hero-svetla, .hero-cervena, .hero-osobni {
+  border-radius: 0 0 56% 12% / 0 0 46px 18px;
+}
+.cta-banner {
+  margin: clamp(18px, 3vw, 48px) auto;
+  width: min(calc(100% - 32px), 1320px);
+  border-radius: clamp(28px, 4vw, 60px) 24px;
+}
+.cta-inner { padding-inline: clamp(18px, 4vw, 64px); }

@@ -15,3 +15,4 @@
   .hero-cervena .hero-layout { grid-template-columns: 1fr; }
   .hero-cervena .hero-landmark { width: min(72vw, 280px); }
 }
+.hero-cervena .hero-landmark { border-radius: 48% 48% 32px 32px / 28% 28% 32px 32px; }

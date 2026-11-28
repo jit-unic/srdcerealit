@@ -55,3 +55,16 @@ body { background: var(--paper); }
   .feature-grid .feature-card { grid-template-columns: 40px 1fr; gap: 8px 16px; padding: 20px 0; }
   .feature-card p { grid-column: 2; }
 }
+
+.introduction {
+  width: calc(100% - clamp(24px, 4vw, 64px)); margin-inline: auto;
+  border-radius: clamp(32px, 5vw, 76px) 24px; overflow: hidden;
+}
+.contact-card, .about-photo-card { border-radius: 22px; }
+.intro-photo figcaption { border-radius: 12px; right: 24px; }
+@media (max-width: 760px) {
+  .introduction { background: #fffdf8; padding-bottom: 6px; }
+  .intro-photo { border-bottom-left-radius: 38px; overflow: hidden; }
+  .intro-photo img { object-position: 65% center; }
+  .intro-photo figcaption { right: 6px; bottom: 6px; }
+}

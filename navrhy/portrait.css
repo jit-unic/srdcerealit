@@ -21,3 +21,5 @@
   .hero-osobni .portrait-stage { min-height: 280px; }
   .hero-osobni .hero-btns, .hero-osobni .hero-subtitle { margin: 0; }
 }
+.hero-osobni .hero-photo { border-radius: 58px 26px 26px 26px; overflow: hidden; }
+.hero-osobni .portrait-stage { border-radius: 48px 18px 18px 18px; overflow: hidden; }
