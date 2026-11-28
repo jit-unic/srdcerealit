@@ -165,6 +165,7 @@
     @media (min-width: 1024px) { .contact-grid { grid-template-columns: 1fr 1.2fr; } }
   
     .design-switch { position: fixed; z-index: 1200; inset: 0 0 auto; height: 42px; display: flex; align-items: center; justify-content: center; gap: 20px; padding: 0 10px; background: #f6e9e4; color: #49352f; font-size: 12px; }
+    .design-switch { overflow-x: auto; white-space: nowrap; justify-content: safe center; }
     .design-switch a { text-decoration: underline; text-underline-offset: 4px; }
     .design-switch [aria-current] { font-weight: 800; text-decoration-thickness: 2px; }
     .site-header { top: 42px; }
@@ -174,7 +175,7 @@
     @media (max-width: 760px) { .design-switch { gap: 12px; font-size: 11px; } .design-switch span { display: none; } }
 </style>
 </head>
-<body><nav class="design-switch" aria-label="Varianty návrhu"><span>NÁVRHY WEBU</span><a href="svetla.html">01 Světlá</a><a href="cervena.html" >02 Červená</a><a href="osobni.html" >03 S Evou</a><a href="puvodni.html" aria-current="page">04 Původní</a><a href="interier.html">05 Interiér</a></nav>
+<body><nav class="design-switch" aria-label="Varianty návrhu"><span>NÁVRHY WEBU</span><a href="svetla.html">01 Světlá</a><a href="cervena.html" >02 Červená</a><a href="osobni.html" >03 S Evou</a><a href="puvodni.html" aria-current="page">04 Původní</a><a href="interier.html">05 Interiér</a><a href="nemovitosti.html">06 Nemovitosti</a></nav>
 
 <!-- HEADER -->
 <header class="site-header">
