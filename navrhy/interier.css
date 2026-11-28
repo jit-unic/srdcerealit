@@ -1,0 +1,18 @@
+.hero-interier { background: #fbf7ef; padding-bottom: clamp(42px, 6vw, 88px); }
+.introduction { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(30px, 5vw, 76px); align-items: center; }
+.hero-interier h1 { color: #402d26; font: 400 clamp(3.8rem, 6.5vw, 7rem)/.98 Georgia, serif; letter-spacing: -.055em; margin: 0; }
+.hero-interier h1 em { display: block; color: #963347; }
+.profession { margin-top: 22px; font-weight: 600; color: #523e35; }
+.invitation { margin: 22px 0; color: #614e44; max-width: 43ch; line-height: 1.7; }
+.intro-links { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; }
+.intro-links a + a { color: #704031; text-decoration: underline; text-underline-offset: 4px; }
+.intro-photo { margin: 0; }
+.intro-photo img { display: block; width: 100%; height: auto; border-radius: 4px 56px 4px 4px; }
+.intro-photo figcaption { color: #68564c; font-size: .78rem; margin-top: 8px; }
+@media (max-width: 760px) {
+  .introduction { grid-template-columns: 1fr; gap: 24px; }
+  .hero-interier h1 { font-size: clamp(3.3rem, 11vw, 5rem); }
+  .hero-interier h1 em { display: inline; }
+  .profession { margin-top: 12px; }
+  .intro-photo img { border-top-right-radius: 32px; }
+}
