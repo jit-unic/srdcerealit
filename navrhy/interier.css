@@ -14,8 +14,8 @@ body { background: var(--paper); }
 .hero-interier h1, .display-2 {
   font-family: var(--font-display); font-weight: 550; letter-spacing: -.055em; line-height: 1.04;
 }
-.hero-interier h1 { font-size: clamp(4rem, 7.4vw, 7.6rem); margin: 0 0 18px; color: white; }
-.hero-interier h1 em { display: block; font-style: normal; }
+.hero-interier h1 { max-width: none; font-size: clamp(4rem, 7.4vw, 6.5rem); margin: 0 0 18px; color: white; }
+.hero-interier h1 em { display: block; font-style: normal; white-space: nowrap; }
 .profession { color: #fff; font-size: clamp(1.1rem, 1.5vw, 1.42rem); }
 .invitation { max-width: 41ch; margin: 18px 0 26px; line-height: 1.65; color: #fff; }
 .intro-links { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
@@ -47,7 +47,7 @@ body { background: var(--paper); }
   .intro-photo::after { display: none; }
   .intro-photo img { display: block; height: clamp(185px, 52vw, 310px); object-position: center 55%; }
   .intro-copy { padding: 27px 6vw 36px; }
-  .hero-interier h1 { font-size: clamp(2.7rem, 9vw, 4.3rem); color: #322822; }
+  .hero-interier h1 { font-size: clamp(2rem, 9vw, 4.3rem); color: #322822; }
   .hero-interier h1 em { display: inline; }
   .profession, .invitation { color: #493e37; }
   .intro-links .btn { background: var(--wine); color: white; }
